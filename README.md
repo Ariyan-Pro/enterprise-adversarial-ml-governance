@@ -1,6 +1,6 @@
 <!-- ============================================================
   Enterprise Adversarial ML Governance Engine
-  README prototype  |  Ariyan Pro  |  2026
+  README prototype  |  Ariyan Nadeem  |  2026
   ============================================================ -->
 
 <div align="center">
@@ -746,7 +746,7 @@ Do **not** open public GitHub issues for security vulnerabilities. Report privat
 
 ## 📄 License
 
-[Enterprise MIT](LICENSE) © 2026 [Ariyan Pro](https://github.com/Ariyan-Pro)
+[Enterprise MIT](LICENSE) © 2026 [Ariyan Nadeem](https://github.com/Ariyan-Pro)
 
 ---
 
