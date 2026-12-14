@@ -1,6 +1,6 @@
 <!-- ============================================================
   Enterprise Adversarial ML Governance Engine
-  README v5.0 LTS  |  Ariyan Pro  |  2026
+  README prototype  |  Ariyan Pro  |  2026
   ============================================================ -->
 
 <div align="center">
@@ -9,7 +9,7 @@
 
 # Enterprise Adversarial ML Governance Engine
 
-### v5.0 LTS — Autonomous Security Nervous System for Global AI Fleets
+### Prototype for adversarial ML robustness experiments and governance workflows
 
 [![Release](https://img.shields.io/badge/dynamic/toml?url=https%3A%2F%2Fraw.githubusercontent.com%2FAriyan-Pro%2Fenterprise-adversarial-ml-governance%2Fmain%2Fpyproject.toml&query=tool.commitizen.version&label=release&color=0052CC&style=for-the-badge)](https://github.com/Ariyan-Pro/enterprise-adversarial-ml-governance/releases)
 [![License](https://img.shields.io/badge/License-Enterprise_MIT-00C853?style=for-the-badge&logo=opensourceinitiative)](LICENSE)
@@ -27,7 +27,7 @@
 [![Kaggle Notebook](https://img.shields.io/badge/Kaggle-GPU_Demo-20BEFF?style=flat-square&logo=kaggle)](https://www.kaggle.com/code/ariyannadeem/enterprise-adversarial-ml)
 [![Docker Hub](https://img.shields.io/badge/DockerHub-Image-2496ED?style=flat-square&logo=docker)](https://hub.docker.com/r/ariyanpro/adversarial-ml-engine)
 
-[🚀 Quick Start](#-planet-scale-quick-start) · [🏗️ Architecture](#️-planet-scale-architecture) · [📊 Metrics](#-executive-metrics-dashboard) · [🔐 Security](#-security-controls) · [🧪 Validation](#-validation-matrix) · [🐛 Issues](https://github.com/Ariyan-Pro/enterprise-adversarial-ml-governance/issues)
+[🚀 Quick Start](#-quick-start) · [🏗️ Architecture](#️-architecture) · [📊 Metrics](#-executive-metrics-dashboard) · [🔐 Security](#-security-controls) · [🧪 Validation](#-validation-matrix) · [🐛 Issues](https://github.com/Ariyan-Pro/enterprise-adversarial-ml-governance/issues)
 
 </div>
 
@@ -37,7 +37,7 @@
 
 Production ML models are under constant adversarial attack — from FGSM perturbations to Carlini-Wagner L₂ attacks. Most organizations discover this *after* a failure. This engine discovers it autonomously, *before* impact.
 
-The **Enterprise Adversarial ML Governance Engine v5.0 LTS** is a planet-scale autonomous security nervous system that continuously monitors, attacks, defends, and governs AI model fleets with:
+This repository contains an adversarial ML governance prototype that continuously monitors, attacks, defends, and governs AI model fleets with:
 
 - **99.0% clean accuracy** preserved under full governance
 - **96.6–99.0% robustness** across FGSM, PGD, DeepFool, and C&W L₂ attacks
@@ -72,7 +72,7 @@ The **Enterprise Adversarial ML Governance Engine v5.0 LTS** is a planet-scale a
 ## ✨ Features
 
 - **⚔️ Full Attack Arsenal** — FGSM, PGD, DeepFool, C&W L₂ implemented and continuously exercised against live models to generate real robustness telemetry.
-- **🛡️ Multi-Layer Defense Stack** — Adversarial training, input preprocessing, certified defenses, and inference-time detection running as a unified pipeline.
+- **🛡️ Multi-Layer Defense Stack** — Adversarial training, input preprocessing, defense experiments, and inference-time detection running as a unified pipeline.
 - **🧠 Autonomous Governance Core** — Async Python decision engine continuously evaluates attack telemetry, triggers defenses, rotates models, and logs every action with full audit chain.
 - **🗄️ 7-Table SQLite Memory Galaxy** — Structured governance memory: attack logs, defense state, model registry, compliance events, telemetry, alerts, and audit trails — all in WAL mode for concurrent access.
 - **📡 Cross-Domain Signalling Bus** — gRPC + Protobuf event bus connecting attack detection, defense orchestration, model registry, and compliance reporting with sub-millisecond inter-component latency.
@@ -82,7 +82,7 @@ The **Enterprise Adversarial ML Governance Engine v5.0 LTS** is a planet-scale a
 
 ---
 
-## 🏗️ Planet-Scale Architecture
+## 🏗️ Architecture
 
 ### Mermaid Diagrams — Paste at [mermaid.live](https://mermaid.live) to Render & Export PNG/SVG
 
@@ -90,7 +90,7 @@ The **Enterprise Adversarial ML Governance Engine v5.0 LTS** is a planet-scale a
 
 ---
 
-#### Diagram 1 — Full Planet-Scale Architecture
+#### Diagram 1 — Full Architecture
 
 ```mermaid
 graph TD
@@ -219,7 +219,7 @@ xychart-beta
 
 ---
 
-## 🚀 Planet-Scale Quick Start
+## 🚀 Quick Start
 
 ### PowerShell — Setup & Launch
 
@@ -388,7 +388,7 @@ colors   = ['#28a745', '#ffc107', '#fd7e14', '#58a6ff', '#6f42c1']
 bars = ax.bar(attacks, accuracy, color=colors, width=0.55, zorder=3)
 ax.set_ylim(90, 101)
 ax.set_ylabel('Robustness / Accuracy (%)', color='#c9d1d9', fontsize=12)
-ax.set_title('Enterprise Adversarial ML Governance Engine v5.0 LTS\nModel Robustness by Attack Type',
+ax.set_title('Enterprise Adversarial ML Governance (prototype)\nModel Robustness by Attack Type',
              color='#c9d1d9', fontsize=13, pad=14)
 ax.tick_params(colors='#c9d1d9')
 ax.spines[:].set_color('#30363d')
@@ -498,7 +498,7 @@ ax.set_yticklabels(['25', '50', '75', '100'], color='#8b949e', fontsize=8)
 ax.grid(color='#30363d', linewidth=0.8)
 ax.spines['polar'].set_color('#30363d')
 
-ax.set_title('Enterprise Compliance Coverage\nEnterprise Adversarial ML Governance Engine v5.0 LTS',
+ax.set_title('Enterprise Compliance Coverage\nEnterprise Adversarial ML Governance (prototype)',
              color='#c9d1d9', fontsize=12, pad=20, y=1.08)
 
 for angle, score, label in zip(angles[:-1], scores, standards):
@@ -532,7 +532,7 @@ ax.set_facecolor('#161b22')
 
 attacks   = ['FGSM', 'PGD', 'DeepFool', 'C&W L₂']
 defenses  = ['Adversarial\nTraining', 'Input\nPreprocessing',
-             'Certified\nDefense', 'Inference\nDetection', 'Model\nRollback']
+             'reviewed\nDefense', 'Inference\nDetection', 'Model\nRollback']
 
 # Coverage matrix: 1=covered, 0=not, 0.5=partial
 coverage = np.array([
@@ -551,7 +551,7 @@ ax.set_xticks(range(len(defenses)))
 ax.set_xticklabels(defenses, color='#c9d1d9', fontsize=10)
 ax.set_yticks(range(len(attacks)))
 ax.set_yticklabels(attacks, color='#c9d1d9', fontsize=11, fontweight='bold')
-ax.set_title('Attack × Defense Coverage Matrix\nEnterprise Adversarial ML Governance Engine v5.0 LTS',
+ax.set_title('Attack × Defense Coverage Matrix\nEnterprise Adversarial ML Governance (prototype)',
              color='#c9d1d9', fontsize=13, pad=12)
 ax.tick_params(colors='#c9d1d9')
 
@@ -729,7 +729,7 @@ enterprise-adversarial-ml-governance/
 ├── verify_phase5.py            # Phase 5 verification
 ├── check_phase5.py             # Phase 5 readiness gate
 ├── launch_phase5.bat           # Windows batch launcher
-├── LTS_MANIFEST.md             # 10-year survivability manifest
+├── LTS_MANIFEST.md             # project manifest
 ├── Executive_Deployment_Report_Phase5.md
 ├── pyproject.toml
 ├── requirements.txt
@@ -766,6 +766,6 @@ Do **not** open public GitHub issues for security vulnerabilities. Report privat
 
 ⭐ If this engine protects your fleet, a star helps others find it.
 
-[🚀 Quick Start](#-planet-scale-quick-start) · [📊 Metrics](#-executive-metrics-dashboard) · [🔐 Security](#-security-controls) · [🧪 Validation](#-validation-matrix)
+[🚀 Quick Start](#-quick-start) · [📊 Metrics](#-executive-metrics-dashboard) · [🔐 Security](#-security-controls) · [🧪 Validation](#-validation-matrix)
 
 </div>

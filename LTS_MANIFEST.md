@@ -1,5 +1,5 @@
 ﻿# ============================================================================
-# ENTERPRISE ADVERSARIAL ML GOVERNANCE ENGINE v5.0 LTS
+# ENTERPRISE ADVERSARIAL ML GOVERNANCE ENGINE prototype
 # LONG-TERM SUPPORT MANIFEST
 # ============================================================================
 
@@ -47,7 +47,7 @@ PARAMETERS: 207,018 (MNIST CNN) / 1,199,882 (Fixed)
    - API endpoints stable
    - Architecture principles locked
 
-3. COMPATIBILITY GUARANTEE
+3. Compatibility notes
    - Python 3.11+ compatibility maintained
    - SQLAlchemy ORM patterns preserved
    - FastAPI 3.0.0+ compatibility
@@ -60,10 +60,10 @@ POST /api/predict     - Adversarial-protected prediction
 GET  /docs            - API documentation (Swagger UI)
 
 ## 🧠 SYSTEM CHARACTERISTICS
-- Autonomous security nervous system
+- adversarial ML governance prototype
 - 7-table persistent memory ecosystem
 - Cross-domain ML governance (Vision/Tabular/Text/Time-series)
-- 10-year survivability foundation
+- longer-term maintenance considerations (not verified)
 - Production-grade enterprise API
 
 ## 📞 SUPPORT

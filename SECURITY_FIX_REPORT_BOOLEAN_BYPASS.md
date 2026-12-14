@@ -379,5 +379,5 @@ Expected output:
 ---
 
 **Report Generated:** May 4, 2026  
-**Test Environment:** Enterprise Adversarial ML Governance Engine v5.0 LTS  
+**Test Environment:** Enterprise Adversarial ML Governance (prototype)  
 **Tester:** Automated Security Penetration Test Suite  
