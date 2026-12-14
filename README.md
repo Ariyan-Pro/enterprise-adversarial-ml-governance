@@ -586,7 +586,7 @@ print("Saved: charts/attack_coverage_matrix.png")
 | **VEX** | CSAF 2.0 vulnerability exploitability exchange | `vex.csaf.json` |
 | **RBAC** | OIDC + JWT role-based access control | `docs/rbac.md` |
 | **Encryption at Rest** | AES-256-GCM on all governance data | `docs/crypto.md` |
-| **Encryption in Transit** | TLS 1.3 with Perfect Forward Secrecy | `docs/tls.md` |
+| **Encryption in Transit** | TLS 1.3 with suitable forward Secrecy | `docs/tls.md` |
 | **Zero-Trust** | mTLS pod-to-pod communication | `deployment/kubernetes/mtls` |
 
 </div>
